@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "ChotGPT（チョッピー）",
+  "version": "0.1.2",
+  "description": "Chrome 内蔵 AI で原稿、メール、翻訳、写真、録音を扱うローカルチャット。",
+  "permissions": ["contextMenus", "storage"],
+  "action": {"default_title": "ChotGPTを開く"},
+  "commands": {"_execute_action": {"suggested_key": {"default": "Alt+Shift+O"}, "description": "ChotGPTを開く"}},
+  "background": {"service_worker": "background.js"}
+}

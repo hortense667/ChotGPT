@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChotGPT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand"><span class="monogram" aria-hidden="true">Ch</span>ChotGPT</div>
+    <button id="new"><span class="icon edit" aria-hidden="true"></span>新しいチャット</button>
+    <label class="search"><span class="icon glass" aria-hidden="true"></span><input id="search" type="search" placeholder="チャットを検索" aria-label="会話の全文検索"></label>
+    <h2>チャット履歴</h2>
+    <nav id="history" aria-label="チャット履歴"></nav>
+    <div class="local"><span class="local-dot"></span>この端末に保存</div>
+  </aside>
+  <main>
+    <header><button id="menu" aria-label="サイドバーを開閉" aria-controls="sidebar"><span class="icon panel"></span></button><strong>ChotGPT</strong><span id="heading"></span></header>
+    <div class="workspace">
+      <div id="welcome"><h1>今日はどんなお手伝いをしましょうか？</h1></div>
+      <section id="scroll" aria-label="会話"><div id="thread"></div></section>
+      <footer>
+        <div class="compose">
+          <textarea id="input" aria-label="メッセージ" rows="2" placeholder="メッセージを入力"></textarea>
+          <div class="tools">
+            <select id="mode" aria-label="タスク"></select>
+            <select id="lang" aria-label="翻訳先" hidden><option value="ja">日本語へ</option><option value="en">英語へ</option></select>
+            <label id="attach" hidden><span id="filelabel"></span><input type="file" id="file"></label>
+            <button id="send" aria-label="送信" title="送信（Enter、Shift＋Enterで改行）">↑</button>
+          </div>
+        </div>
+        <div id="notice" role="status"></div>
+      </footer>
+      <div id="cards" aria-label="よく使うタスク"></div>
+    </div>
+    <div id="status" role="status"></div>
+  </main>
+  <script src="proof.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

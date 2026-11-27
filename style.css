@@ -74,3 +74,6 @@ body.collapsed #sidebar { display: none; }
 .proof-edit { border-top: 1px solid #ddd; padding: 10px 0; }
 .proof-edit .reason { font-size: 14px; color: #555; }
 .proof-edit button { font-size: 13px; border: 1px solid #ddd; border-radius: 16px; padding: 4px 12px; margin: 5px 0; }
+
+.credit { padding: 0 11px 14px; font-size: 11px; line-height: 1.5; color: #666; }
+.credit a { color: inherit; }
